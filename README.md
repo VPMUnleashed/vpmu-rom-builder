@@ -7,6 +7,12 @@ the software is changed. Windows 10 or 11 (it runs on Windows PowerShell, part o
 
 Not affiliated with the PinMAME team or with the machines' makers.
 
+## Download
+
+The [latest release](https://github.com/VPMUnleashed/vpmu-rom-builder/releases/latest) has
+`VPMU-ROM-Builder-v<version>.zip` (and `SHA256SUMS.txt`, its SHA-256): unzip it anywhere and use it
+from there. VPMU's packages carry the builder too, in their `rom-builder` folder.
+
 ## Use
 
 Double-click `Build ROM set.cmd`, then choose the game's software or drop it on the window (or drop
