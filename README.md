@@ -2,7 +2,7 @@
 
 One tool that makes a PinMAME ROM set from the game's software for your machine, which you obtain
 yourself: for [VPMU](https://github.com/VPMUnleashed/vpmu) and VPMUnleashed (Stern SPIKE 2, Chicago
-Gaming's machines and FunHouse 2.0), and for the Stern SPIKE 1 games PinMAME supports. Nothing in
+Gaming's machines and Pedretti Gaming's), and for the Stern SPIKE 1 games PinMAME supports. Nothing in
 the software is changed. Windows 10 or 11 (it runs on Windows PowerShell, part of Windows).
 
 Not affiliated with the PinMAME team or with the machines' makers.
@@ -55,6 +55,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "Build-RomSet.ps1" -Image <f
 | Stern SPIKE 2: the sets VPMU and VPMUnleashed support | the game's SD card image (`.sdcard.raw.zip`, or the `.sdcard.raw` in it) |
 | Chicago Gaming: Pulp Fiction (`pulpf_102`), Cactus Canyon (`ccr_115`; 1.1.7 `ccr_117`), Medieval Madness (`mmr_300`), Attack From Mars (`afmr_100`), Monster Bash (`mbr_103`) | the game's software for the machine (a `.7z`; Cactus Canyon 1.1.7's is a `.zip`, read through 7-Zip), the card image in it, or a dump of the machine's eMMC |
 | FunHouse 2.0 / Rudy's Nightmare (`fh2_11`) | the kit's SD card image (`sdcard10.zip`) and its two game packages (`pinball-fh2-10.code`, `pinball-fh2-1010_1.code`): any one, the others are found beside it |
+| Whirlwind: Total Chaos (`whirltc_070`), Pedretti's kit for Williams' Whirlwind | the kit's SD card image (`sdcard11.zip`) and its game package (`pinball-ww-070.code`): either one, the other is found beside it |
+| Tales of the Arabian Nights (`totanr_0992`), Pedretti's remake | the machine's SD card image, or the zip it comes in (the game's version 0.9.92) |
 | Stern SPIKE 1: the sets PinMAME supports | the SD card image (`.iso.zip`, `.iso`), a card dump (`.bin`, `.img`, `.7z`), or the update package (`.spk`) |
 
 A single SPIKE 1 or SPIKE 2 card of a code version with no set yet still gives a zip, named after
